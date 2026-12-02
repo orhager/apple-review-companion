@@ -8,7 +8,7 @@
 
 **מי בנה את זה?** אני אור, מוזיקאי ובמאי שבונה אפליקציות iOS עם AI בלי רקע בתכנות. הערוץ שלי ביוטיוב: Émilion Caméléon.
 
-הסרטון: [קישור לסרטון ביוטיוב יתווסף כאן]
+הסרטון: https://youtu.be/gb0xXJSlTu8
 
 **מאיפה זה בא?** האפליקציה שלי Nili (אפליקציית חדשות) נדחתה ארבע פעמים: "לא מספיק אפליקציה" (Guideline 4.2), תצוגה שבורה באייפד, מסך שנתקע כי השרת ישן, פיד ריק, ודחייה אחת שפשוט חזרה על הקודמת. בסוף היא אושרה, אחרי שהוספתי וידג'ט למסך הבית, מצב אופליין, הגדרות מהדורות, שיתוף, והערות מפורטות לבודק. היו גם לקחים מאפליקציה נוספת שלי, Paradudle: דחייה על תאימות לאייפד, והשקה מחדש עם מנויים. כל זה ישב לי בראש, אז הכנסתי את זה לסקיל.
 
@@ -48,7 +48,7 @@ A Claude Code skill that helps you get iOS apps through Apple's App Store review
 
 **Who made it?** Or, a musician and director who builds iOS apps with AI and no coding background. YouTube channel: Émilion Caméléon.
 
-Video: [YouTube video link goes here]
+Video: https://youtu.be/gb0xXJSlTu8
 
 **Where it comes from.** Or's news app Nili was rejected four times: Guideline 4.2 ("not app-like enough"), a broken iPad layout, a frozen screen while waiting for a sleeping server, an empty feed, and one copy-paste repeat rejection. It was approved after adding a home-screen widget, offline mode, edition settings, sharing, and detailed Notes for Review. More lessons came from another of his apps, Paradudle: an iPad-compatibility rejection and a relaunch with subscriptions. The skill files themselves are written generically, so they work for any app.
 
